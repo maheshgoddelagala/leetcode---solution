@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/maheshgoddelagala/leetcode---solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0724-find-pivot-index](https://github.com/maheshgoddelagala/leetcode---solution/tree/master/0724-find-pivot-index) |
 | [3663-find-the-least-frequent-digit](https://github.com/maheshgoddelagala/leetcode---solution/tree/master/3663-find-the-least-frequent-digit) |
 ## Hash Table
 |  |
@@ -27,4 +28,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3663-find-the-least-frequent-digit](https://github.com/maheshgoddelagala/leetcode---solution/tree/master/3663-find-the-least-frequent-digit) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/maheshgoddelagala/leetcode---solution/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
